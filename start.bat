@@ -1,0 +1,1 @@
+@echo off\necho Starting PetTrack Web Application...\necho.\n\necho Installing dependencies...\nnpm install\n\necho.\necho Starting development server...\necho.\necho The web app will open at: http://localhost:5173\necho Backend should be running at: http://localhost:3000\necho.\n\nnpm run dev\n\npause
